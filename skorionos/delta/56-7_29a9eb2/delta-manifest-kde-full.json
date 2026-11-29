@@ -1,0 +1,91 @@
+{
+  "version": "56-7_29a9eb2",
+  "branch": "kde-full",
+  "deltas": [
+    {
+      "from_version": "56-2_444a43f",
+      "from_tag": "56-2_444a43f",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-2_444a43f.skdelta",
+      "checksum": "sha256:ccf4fd2d7cacfce11bf6d5b6c2f9f997c23bde2b05a7bf74ae9b68f661abc9af",
+      "size": 2441691652,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:92ee26622f414a79bad8bdcb3e01f7480f5c297f32d49565970938861583e04a",
+        "sha256:c47264353dc6d9a3de34e250083889e9eca8c1d75ad63e9c33f69d6bfc49fbe2"
+      ]
+    },
+    {
+      "from_version": "56-7_d462926",
+      "from_tag": "56-7_d462926",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-7_d462926.skdelta",
+      "checksum": "sha256:cb965eccbef095c07c6995c46481a187f1900ae018d3d17ba9be2eed1f92936f",
+      "size": 715755224,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-3_9d3fe89",
+      "from_tag": "56-3_9d3fe89",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-3_9d3fe89.skdelta",
+      "checksum": "sha256:b82cc4a6999e2390bcdad5e0f32a01552847e6e796b568d0a29ff75d7e06dc0c",
+      "size": 2332681888,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:6d787fae0100d82542f4c8adf69a361b20dbd40b907cf7610a4971c4b2d64762",
+        "sha256:6afa13cef1746e492c8779d6abb85dd4c2a6dbc946ad686c8ae1e1c0c5cdb422"
+      ]
+    },
+    {
+      "from_version": "56-7_4bf3ef4",
+      "from_tag": "56-7_4bf3ef4",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-7_4bf3ef4.skdelta",
+      "checksum": "sha256:40b9e02ed3c2afe7f642fd34d4cc23b72611cb5fd2f0e375688e126e8a59b24d",
+      "size": 294154472,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:9475d1eaaaf87987e3f43e63a7a51514e61c6e1c418bffa4e5b879622ab3f59f",
+      "size": 1814637056,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-1_89e7d83",
+      "from_tag": "56-1_89e7d83",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-1_89e7d83.skdelta",
+      "checksum": "sha256:73c05c4bac3f6dc6a71886121b1d93e92c6895977ebe00a8bbb7c27ff597eda2",
+      "size": 2480057776,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:6061414ae00edf5724eb5249f19ef28ddabfbc1a2e96bb46ff8d6cb22855102a",
+        "sha256:37626e12b1f8a163c78ff69e681cecd616b112929529fe6c25c888560ae3d09f"
+      ]
+    },
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-7_29a9eb2-kde-full.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:6e2a93dbd88a8226591568247c000847202c316d3dea56618709ce811a34678b",
+      "size": 1831239876,
+      "full_size": 4326613084,
+      "target_meta_hash": "2708d5425ddff14882721cf1432e6fa03ab2911e40e997eaf93366664eeed6dc",
+      "format": "rsync-batch"
+    }
+  ]
+}

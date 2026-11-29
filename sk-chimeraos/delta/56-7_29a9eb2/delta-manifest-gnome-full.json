@@ -1,0 +1,86 @@
+{
+  "version": "56-7_29a9eb2",
+  "branch": "gnome-full",
+  "deltas": [
+    {
+      "from_version": "56-2_444a43f",
+      "from_tag": "56-2_444a43f",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-2_444a43f.skdelta",
+      "checksum": "sha256:5bd1fa123f6f2bf0fee33672f6e18fad366df16c4fe540ab339e1403bad27d12",
+      "size": 2098684680,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:52a97307f9fa934022e272c795f9608313287d30367897e305a165da8b1ef93f",
+        "sha256:b5783fe85fb93a6db0fbee590fc44a793101fd0c13f25fa657f59740208ba091"
+      ]
+    },
+    {
+      "from_version": "56-7_4bf3ef4",
+      "from_tag": "56-7_4bf3ef4",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-7_4bf3ef4.skdelta",
+      "checksum": "sha256:574538f7fc4b989514a830f22800503e193af7acf6dabbd7ce10fa1c36772727",
+      "size": 294007180,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-3_9d3fe89",
+      "from_tag": "56-3_9d3fe89",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-3_9d3fe89.skdelta",
+      "checksum": "sha256:752174467d092506680e4d1e41ff4eb38eacce0dcf29fe11e4bcd0ca85ddca09",
+      "size": 1996182872,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-1_89e7d83",
+      "from_tag": "56-1_89e7d83",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-1_89e7d83.skdelta",
+      "checksum": "sha256:1c032cc58d5d714a33d9440cd3188cb80752c874cd0fa97f8f3ee3d9a819cdc2",
+      "size": 2139063692,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:068d0fd95cb9d29e5698f98318e0de4ca7d762a0cde8eea477e8fd1a9810e4ce",
+        "sha256:22e6e770fc07259ed42303d85540e5e3a04433a75401e1eb83f834ac512ac507"
+      ]
+    },
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:614d52193ef9a6d56be50a74ef58e9f4467a46261941fae3278165f9b8fca7b8",
+      "size": 1641096100,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-7_d462926",
+      "from_tag": "56-7_d462926",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-7_d462926.skdelta",
+      "checksum": "sha256:9547f79592bccc38b5fab0252ac1f33c97fcce4a8f98a81730b49e3e4ac960d9",
+      "size": 642911168,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-7_29a9eb2-gnome-full.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:c28c45287d81f25afc9031b46986daed21050905651d59dfcbf9c6e246c2a707",
+      "size": 1621068316,
+      "full_size": 3668626336,
+      "target_meta_hash": "e84236afa694ef63d297586d2a40a24b1347a0b6ed0ad4cf3bff85bc245caf77",
+      "format": "rsync-batch"
+    }
+  ]
+}
