@@ -1,5 +1,841 @@
 [
   {
+    "created_at": "2026-12-01T18:29:59Z",
+    "prerelease": true,
+    "name": "SkorionOS 56-7 (50bf993) ",
+    "tag_name": "56-7_50bf993",
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-gnome-core.txt",
+        "state": "uploaded",
+        "name": "build_info-gnome-core.txt",
+        "size": 21371
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-gnome-full.txt",
+        "state": "uploaded",
+        "name": "build_info-gnome-full.txt",
+        "size": 26562
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-gnome-nv.txt",
+        "state": "uploaded",
+        "name": "build_info-gnome-nv.txt",
+        "size": 25837
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-gnome.txt",
+        "state": "uploaded",
+        "name": "build_info-gnome.txt",
+        "size": 25556
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-hyprland-core.txt",
+        "state": "uploaded",
+        "name": "build_info-hyprland-core.txt",
+        "size": 21089
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-hyprland-full.txt",
+        "state": "uploaded",
+        "name": "build_info-hyprland-full.txt",
+        "size": 26200
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-hyprland.txt",
+        "state": "uploaded",
+        "name": "build_info-hyprland.txt",
+        "size": 25194
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-kde-core.txt",
+        "state": "uploaded",
+        "name": "build_info-kde-core.txt",
+        "size": 23490
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-kde-full.txt",
+        "state": "uploaded",
+        "name": "build_info-kde-full.txt",
+        "size": 28599
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-kde-nv.txt",
+        "state": "uploaded",
+        "name": "build_info-kde-nv.txt",
+        "size": 27905
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/build_info-kde.txt",
+        "state": "uploaded",
+        "name": "build_info-kde.txt",
+        "size": 27573
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-gnome-core.txt",
+        "state": "uploaded",
+        "name": "container-gnome-core.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-gnome-full.txt",
+        "state": "uploaded",
+        "name": "container-gnome-full.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-gnome-nv.txt",
+        "state": "uploaded",
+        "name": "container-gnome-nv.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-gnome.txt",
+        "state": "uploaded",
+        "name": "container-gnome.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-hyprland-core.txt",
+        "state": "uploaded",
+        "name": "container-hyprland-core.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-hyprland-full.txt",
+        "state": "uploaded",
+        "name": "container-hyprland-full.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-hyprland.txt",
+        "state": "uploaded",
+        "name": "container-hyprland.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-kde-core.txt",
+        "state": "uploaded",
+        "name": "container-kde-core.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-kde-full.txt",
+        "state": "uploaded",
+        "name": "container-kde-full.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-kde-nv.txt",
+        "state": "uploaded",
+        "name": "container-kde-nv.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/container-kde.txt",
+        "state": "uploaded",
+        "name": "container-kde.txt",
+        "size": 100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-gnome-core.json",
+        "state": "uploaded",
+        "name": "delta-manifest-gnome-core.json",
+        "size": 2708
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-gnome-full.json",
+        "state": "uploaded",
+        "name": "delta-manifest-gnome-full.json",
+        "size": 3150
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-gnome-nv.json",
+        "state": "uploaded",
+        "name": "delta-manifest-gnome-nv.json",
+        "size": 2697
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-gnome.json",
+        "state": "uploaded",
+        "name": "delta-manifest-gnome.json",
+        "size": 2674
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-hyprland-core.json",
+        "state": "uploaded",
+        "name": "delta-manifest-hyprland-core.json",
+        "size": 2729
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-hyprland-full.json",
+        "state": "uploaded",
+        "name": "delta-manifest-hyprland-full.json",
+        "size": 3171
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-hyprland.json",
+        "state": "uploaded",
+        "name": "delta-manifest-hyprland.json",
+        "size": 2697
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-kde-core.json",
+        "state": "uploaded",
+        "name": "delta-manifest-kde-core.json",
+        "size": 2696
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-kde-full.json",
+        "state": "uploaded",
+        "name": "delta-manifest-kde-full.json",
+        "size": 3136
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-kde-nv.json",
+        "state": "uploaded",
+        "name": "delta-manifest-kde-nv.json",
+        "size": 2683
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/delta-manifest-kde.json",
+        "state": "uploaded",
+        "name": "delta-manifest-kde.json",
+        "size": 2662
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-gnome-core.txt",
+        "state": "uploaded",
+        "name": "sha256sum-gnome-core.txt",
+        "size": 107
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-gnome-full.txt",
+        "state": "uploaded",
+        "name": "sha256sum-gnome-full.txt",
+        "size": 230
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-gnome-nv.txt",
+        "state": "uploaded",
+        "name": "sha256sum-gnome-nv.txt",
+        "size": 226
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-gnome.txt",
+        "state": "uploaded",
+        "name": "sha256sum-gnome.txt",
+        "size": 220
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-hyprland-core.txt",
+        "state": "uploaded",
+        "name": "sha256sum-hyprland-core.txt",
+        "size": 236
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-hyprland-full.txt",
+        "state": "uploaded",
+        "name": "sha256sum-hyprland-full.txt",
+        "size": 236
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-hyprland.txt",
+        "state": "uploaded",
+        "name": "sha256sum-hyprland.txt",
+        "size": 226
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-kde-core.txt",
+        "state": "uploaded",
+        "name": "sha256sum-kde-core.txt",
+        "size": 226
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-kde-full.txt",
+        "state": "uploaded",
+        "name": "sha256sum-kde-full.txt",
+        "size": 339
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-kde-nv.txt",
+        "state": "uploaded",
+        "name": "sha256sum-kde-nv.txt",
+        "size": 222
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/sha256sum-kde.txt",
+        "state": "uploaded",
+        "name": "sha256sum-kde.txt",
+        "size": 216
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-2_444a43f.skdelta",
+        "size": 1118709456
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-3_9d3fe89.skdelta",
+        "size": 1052906988
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-4_a5829e0.skdelta",
+        "size": 857283172
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-5_560bc7f.skdelta",
+        "size": 854226472
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-7_29a9eb2.skdelta",
+        "size": 5495764
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.from_56-7_4bf3ef4.skdelta",
+        "size": 8767624
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-core.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-core.skosys",
+        "size": 2033625784
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-2_444a43f.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-2_444a43f.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-2_444a43f.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-2_444a43f.part2-2.skdelta",
+        "size": 161665264
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "size": 61564340
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-4_a5829e0.skdelta",
+        "size": 1744056760
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-5_560bc7f.skdelta",
+        "size": 1724658024
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-7_29a9eb2.skdelta",
+        "size": 302073488
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.from_56-7_4bf3ef4.skdelta",
+        "size": 555286820
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-full.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-full.part2-2.skosys",
+        "size": 1727358308
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-2_444a43f.skdelta",
+        "size": 1755091804
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-3_9d3fe89.skdelta",
+        "size": 1676389236
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-4_a5829e0.skdelta",
+        "size": 1423380804
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-5_560bc7f.skdelta",
+        "size": 1419046772
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-7_29a9eb2.skdelta",
+        "size": 6209224
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.from_56-7_4bf3ef4.skdelta",
+        "size": 10810308
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome-nv.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome-nv.part2-2.skosys",
+        "size": 1108036516
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-2_444a43f.skdelta",
+        "size": 1313196540
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-3_9d3fe89.skdelta",
+        "size": 1225933608
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-4_a5829e0.skdelta",
+        "size": 994443640
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-5_560bc7f.skdelta",
+        "size": 988574696
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-7_29a9eb2.skdelta",
+        "size": 6144396
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.from_56-7_4bf3ef4.skdelta",
+        "size": 10743088
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-gnome.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-gnome.part2-2.skosys",
+        "size": 607547368
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-2_444a43f.skdelta",
+        "size": 1174077192
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-3_9d3fe89.skdelta",
+        "size": 1105879372
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-4_a5829e0.skdelta",
+        "size": 892681924
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-5_560bc7f.skdelta",
+        "size": 887321756
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-7_29a9eb2.skdelta",
+        "size": 5968100
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.from_56-7_4bf3ef4.skdelta",
+        "size": 9227380
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-core.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-core.part2-2.skosys",
+        "size": 411908912
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-2_444a43f.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-2_444a43f.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-2_444a43f.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-2_444a43f.part2-2.skdelta",
+        "size": 269674824
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "size": 166035604
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-4_a5829e0.skdelta",
+        "size": 1815262284
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-5_560bc7f.skdelta",
+        "size": 1796987012
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-7_29a9eb2.skdelta",
+        "size": 302122128
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.from_56-7_4bf3ef4.skdelta",
+        "size": 555236832
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland-full.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland-full.part2-2.skosys",
+        "size": 1904403780
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-2_444a43f.skdelta",
+        "size": 1419336688
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-3_9d3fe89.skdelta",
+        "size": 1334361140
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-4_a5829e0.skdelta",
+        "size": 1065650004
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-5_560bc7f.skdelta",
+        "size": 1061557616
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-7_29a9eb2.skdelta",
+        "size": 6206784
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.from_56-7_4bf3ef4.skdelta",
+        "size": 10785036
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-hyprland.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-hyprland.part2-2.skosys",
+        "size": 766266152
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-2_444a43f.skdelta",
+        "size": 1320913344
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-3_9d3fe89.skdelta",
+        "size": 1251585968
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-4_a5829e0.skdelta",
+        "size": 1016378232
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-5_560bc7f.skdelta",
+        "size": 1009776560
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-7_29a9eb2.skdelta",
+        "size": 6022108
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.from_56-7_4bf3ef4.skdelta",
+        "size": 9275376
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-core.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-core.part2-2.skosys",
+        "size": 581493780
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-2_444a43f.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-2_444a43f.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-2_444a43f.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-2_444a43f.part2-2.skdelta",
+        "size": 507117712
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-3_9d3fe89.part1-2.skdelta",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-3_9d3fe89.part2-2.skdelta",
+        "size": 400886068
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-4_a5829e0.skdelta",
+        "size": 1933036436
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-5_560bc7f.skdelta",
+        "size": 1915550736
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-7_29a9eb2.skdelta",
+        "size": 302145744
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.from_56-7_4bf3ef4.skdelta",
+        "size": 555205572
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.part1-3.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.part1-3.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.part2-3.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.part2-3.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-full.part3-3.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-full.part3-3.skosys",
+        "size": 327922984
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-2_444a43f.skdelta",
+        "size": 2005127832
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-3_9d3fe89.skdelta",
+        "size": 1914484660
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-4_a5829e0.skdelta",
+        "size": 1613146900
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-5_560bc7f.skdelta",
+        "size": 1611149196
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-7_29a9eb2.skdelta",
+        "size": 6315788
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.from_56-7_4bf3ef4.skdelta",
+        "size": 10903616
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde-nv.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde-nv.part2-2.skosys",
+        "size": 1615825064
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-2_444a43f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-2_444a43f.skdelta",
+        "size": 1561390452
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-3_9d3fe89.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-3_9d3fe89.skdelta",
+        "size": 1467261340
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-4_a5829e0.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-4_a5829e0.skdelta",
+        "size": 1182437776
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-5_560bc7f.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-5_560bc7f.skdelta",
+        "size": 1179223968
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-7_29a9eb2.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-7_29a9eb2.skdelta",
+        "size": 6242208
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.from_56-7_4bf3ef4.skdelta",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.from_56-7_4bf3ef4.skdelta",
+        "size": 10829648
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.part1-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.part1-2.skosys",
+        "size": 2039480320
+      },
+      {
+        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56-7_50bf993/skorionos-56-7_50bf993-kde.part2-2.skosys",
+        "state": "uploaded",
+        "name": "skorionos-56-7_50bf993-kde.part2-2.skosys",
+        "size": 1129422832
+      }
+    ]
+  },
+  {
     "created_at": "2026-11-29T03:57:31Z",
     "prerelease": false,
     "name": "SkorionOS 56-7 (29a9eb2) ",
@@ -68474,338 +69310,6 @@
         "state": "uploaded",
         "name": "skorionos-55-1_d5606b2-kde.part2-2.skosys",
         "size": 623870012
-      }
-    ]
-  },
-  {
-    "created_at": "2026-03-04T13:21:30Z",
-    "prerelease": true,
-    "name": "SkorionOS 56 (549939d) [UNSTABLE]",
-    "tag_name": "56_549939d",
-    "assets": [
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-gnome-core.txt",
-        "state": "uploaded",
-        "name": "build_info-gnome-core.txt",
-        "size": 19643
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-gnome-full.txt",
-        "state": "uploaded",
-        "name": "build_info-gnome-full.txt",
-        "size": 24715
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-gnome-nv.txt",
-        "state": "uploaded",
-        "name": "build_info-gnome-nv.txt",
-        "size": 24528
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-gnome.txt",
-        "state": "uploaded",
-        "name": "build_info-gnome.txt",
-        "size": 24294
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-hyprland-core.txt",
-        "state": "uploaded",
-        "name": "build_info-hyprland-core.txt",
-        "size": 19821
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-hyprland-full.txt",
-        "state": "uploaded",
-        "name": "build_info-hyprland-full.txt",
-        "size": 24641
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-hyprland.txt",
-        "state": "uploaded",
-        "name": "build_info-hyprland.txt",
-        "size": 24246
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-kde-core.txt",
-        "state": "uploaded",
-        "name": "build_info-kde-core.txt",
-        "size": 22121
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-kde-full.txt",
-        "state": "uploaded",
-        "name": "build_info-kde-full.txt",
-        "size": 27023
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-kde-nv.txt",
-        "state": "uploaded",
-        "name": "build_info-kde-nv.txt",
-        "size": 26835
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/build_info-kde.txt",
-        "state": "uploaded",
-        "name": "build_info-kde.txt",
-        "size": 26550
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-gnome-core.txt",
-        "state": "uploaded",
-        "name": "container-gnome-core.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-gnome-full.txt",
-        "state": "uploaded",
-        "name": "container-gnome-full.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-gnome-nv.txt",
-        "state": "uploaded",
-        "name": "container-gnome-nv.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-gnome.txt",
-        "state": "uploaded",
-        "name": "container-gnome.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-hyprland-core.txt",
-        "state": "uploaded",
-        "name": "container-hyprland-core.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-hyprland-full.txt",
-        "state": "uploaded",
-        "name": "container-hyprland-full.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-hyprland.txt",
-        "state": "uploaded",
-        "name": "container-hyprland.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-kde-core.txt",
-        "state": "uploaded",
-        "name": "container-kde-core.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-kde-full.txt",
-        "state": "uploaded",
-        "name": "container-kde-full.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-kde-nv.txt",
-        "state": "uploaded",
-        "name": "container-kde-nv.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/container-kde.txt",
-        "state": "uploaded",
-        "name": "container-kde.txt",
-        "size": 100
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-gnome-core.txt",
-        "state": "uploaded",
-        "name": "sha256sum-gnome-core.txt",
-        "size": 105
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-gnome-full.txt",
-        "state": "uploaded",
-        "name": "sha256sum-gnome-full.txt",
-        "size": 226
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-gnome-nv.txt",
-        "state": "uploaded",
-        "name": "sha256sum-gnome-nv.txt",
-        "size": 222
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-gnome.txt",
-        "state": "uploaded",
-        "name": "sha256sum-gnome.txt",
-        "size": 216
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-hyprland-core.txt",
-        "state": "uploaded",
-        "name": "sha256sum-hyprland-core.txt",
-        "size": 232
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-hyprland-full.txt",
-        "state": "uploaded",
-        "name": "sha256sum-hyprland-full.txt",
-        "size": 232
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-hyprland.txt",
-        "state": "uploaded",
-        "name": "sha256sum-hyprland.txt",
-        "size": 222
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-kde-core.txt",
-        "state": "uploaded",
-        "name": "sha256sum-kde-core.txt",
-        "size": 222
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-kde-full.txt",
-        "state": "uploaded",
-        "name": "sha256sum-kde-full.txt",
-        "size": 222
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-kde-nv.txt",
-        "state": "uploaded",
-        "name": "sha256sum-kde-nv.txt",
-        "size": 218
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/sha256sum-kde.txt",
-        "state": "uploaded",
-        "name": "sha256sum-kde.txt",
-        "size": 212
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome-core.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome-core.skosys",
-        "size": 1916740976
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome-full.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome-full.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome-full.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome-full.part2-2.skosys",
-        "size": 1047463816
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome-nv.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome-nv.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome-nv.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome-nv.part2-2.skosys",
-        "size": 829385812
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-gnome.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-gnome.part2-2.skosys",
-        "size": 441435916
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland-core.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland-core.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland-core.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland-core.part2-2.skosys",
-        "size": 289028024
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland-full.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland-full.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland-full.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland-full.part2-2.skosys",
-        "size": 1206186652
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-hyprland.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-hyprland.part2-2.skosys",
-        "size": 599621704
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-core.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-core.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-core.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-core.part2-2.skosys",
-        "size": 277591996
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-full.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-full.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-full.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-full.part2-2.skosys",
-        "size": 1772764360
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-nv.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-nv.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde-nv.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde-nv.part2-2.skosys",
-        "size": 1206416960
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde.part1-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde.part1-2.skosys",
-        "size": 2039480320
-      },
-      {
-        "browser_download_url": "https://github.com/SkorionOS/skorionos/releases/download/56_549939d/skorionos-56_549939d-kde.part2-2.skosys",
-        "state": "uploaded",
-        "name": "skorionos-56_549939d-kde.part2-2.skosys",
-        "size": 812253212
       }
     ]
   }

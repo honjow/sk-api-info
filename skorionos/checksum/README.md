@@ -19,7 +19,7 @@ checksum/
 
 ## 最新版本
 
-最新版本: **56-7_29a9eb2**
+最新版本: **56-7_50bf993**
 
 最新版本包含的 checksum 文件：
 - sha256sum-kde-core.txt
@@ -35,4 +35,4 @@ checksum/
 - sha256sum-kde-full.txt
 
 ---
-*最后更新: 2026-12-01 18:41:42 UTC*
+*最后更新: 2026-12-02 03:14:05 UTC*

@@ -1,0 +1,76 @@
+{
+  "version": "56-7_50bf993",
+  "branch": "hyprland-full",
+  "deltas": [
+    {
+      "from_version": "56-7_4bf3ef4",
+      "from_tag": "56-7_4bf3ef4",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-7_4bf3ef4.skdelta",
+      "checksum": "sha256:4c1d0c148eb4771975700110b6572b113d002822cda326cf169f6e27b3091bcc",
+      "size": 555236832,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:8c0e772737547db4afa603276594e6070f743cfe937443a944593925c4521dd1",
+      "size": 1815262284,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-2_444a43f",
+      "from_tag": "56-2_444a43f",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-2_444a43f.skdelta",
+      "checksum": "sha256:a619f71b3b3cc052a9faf618ac53c82efd4b6b72f2d1514eb768f4a8aa3878ee",
+      "size": 2309155144,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:c224a374ab3c80a40ade4d5f823a5faadaaf8c2f45af54648ffdb8644e09f491",
+        "sha256:a9b62ff7522e61aee70244aeb6dbecc368b164129ea92b10e2ae310aa461b5cb"
+      ]
+    },
+    {
+      "from_version": "56-3_9d3fe89",
+      "from_tag": "56-3_9d3fe89",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-3_9d3fe89.skdelta",
+      "checksum": "sha256:b0ff44b6bb9bb4a185e8ef89d481db5a563bf8290b1eebc0f7c9c210873372d6",
+      "size": 2205515924,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:5fcd0791c1b45041398bcc0c1b423526964f32bd93e3eafb5eee75f50094b7a9",
+        "sha256:7eb611bce3eb59cf0043a4d9f5ecee72c2802e853d9bb4307f8c2356fa6fc899"
+      ]
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:b54500ec518329dd0955fe8991d0678c006092b42f0de900b784726c8847a365",
+      "size": 1796987012,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-7_29a9eb2",
+      "from_tag": "56-7_29a9eb2",
+      "filename": "skorionos-56-7_50bf993-hyprland-full.from_56-7_29a9eb2.skdelta",
+      "checksum": "sha256:84956a7d8745d3ff5dc0c2ee6498fdf22d8126a89828b467a83d41070c13a781",
+      "size": 302122128,
+      "full_size": 3943884100,
+      "target_meta_hash": "2b6aa1efe181c99810d679db5044dc90cb699747635ddc33a4b075d91f8e9156",
+      "format": "rsync-batch"
+    }
+  ]
+}
