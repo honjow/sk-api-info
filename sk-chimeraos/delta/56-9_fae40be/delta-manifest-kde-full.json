@@ -1,0 +1,81 @@
+{
+  "version": "56-9_fae40be",
+  "branch": "kde-full",
+  "deltas": [
+    {
+      "from_version": "56-7_50bf993",
+      "from_tag": "56-7_50bf993",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-7_50bf993.skdelta",
+      "checksum": "sha256:9c124bacbb13cd53a992430d46e36cc2bcca967add33cb776b73a984af7534a1",
+      "size": 668907948,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-7_29a9eb2",
+      "from_tag": "56-7_29a9eb2",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-7_29a9eb2.skdelta",
+      "checksum": "sha256:661cc2eab281a53468726b5d704f3705ed04a0e4db8349948df7b4e63d51e951",
+      "size": 930119540,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-3_9d3fe89",
+      "from_tag": "56-3_9d3fe89",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-3_9d3fe89.skdelta",
+      "checksum": "sha256:7982aeb4a79cf07cf957919407982faec9502046ede1ce5e0b9d79ef67484042",
+      "size": 2531822964,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:d49c30c06673a021501652348dfdaf14f84c6f3af1ba123a8f980e574cf6671a",
+        "sha256:2f2c6ed85ebd775343a78af0d981d6344e8d9620bccaf782fa7f27a6cfa73d08"
+      ]
+    },
+    {
+      "from_version": "56-8_75594dd",
+      "from_tag": "56-8_75594dd",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-8_75594dd.skdelta",
+      "checksum": "sha256:ded64c905368aee285a3ae0a64295b7d2007affffbb15c1d976d940cf2ed5f93",
+      "size": 208780464,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:2aef644675bd572f8210f79b287c615f0383731a430b6b20a2f4eae2eeafb82c",
+      "size": 2066684444,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:f8c36abac7186f1a2c4507b79f537c682b6616e5bd4cc494d767d11a912bdb72",
+        "sha256:61ac56b82865b63704885a2fa23c90c0db99501b23dda2a38158cb0b680a2e6d"
+      ]
+    },
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-9_fae40be-kde-full.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:3d6534754752dbeed9fefb356b68690c801b3ce69a5d7788edd35ea2ff8ab131",
+      "size": 2071321400,
+      "full_size": 4472007712,
+      "target_meta_hash": "e6307f92d6428d4400a01c14572384c2ab017a58abab246e497ed051795dcb5c",
+      "format": "rsync-batch",
+      "parts": 2,
+      "part_checksums": [
+        "sha256:c1288896ac02dfe89aee35765ba33b4c5e776de2e32d1d1c46626d5abf6f0670",
+        "sha256:a2cde385d58aa1a9166278feec0c46729e48ab6f9c7edf13dd66a88aa31aef56"
+      ]
+    }
+  ]
+}
