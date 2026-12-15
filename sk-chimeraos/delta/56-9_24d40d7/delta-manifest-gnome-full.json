@@ -1,0 +1,56 @@
+{
+  "version": "56-9_24d40d7",
+  "branch": "gnome-full",
+  "deltas": [
+    {
+      "from_version": "56-7_29a9eb2",
+      "from_tag": "56-7_29a9eb2",
+      "filename": "skorionos-56-9_24d40d7-gnome-full.from_56-7_29a9eb2.skdelta",
+      "checksum": "sha256:33c45bb0b90c42a882f92366f742cb3c205c1485bc91859b10d2518bdc10430a",
+      "size": 866891712,
+      "full_size": 3804801008,
+      "target_meta_hash": "9aa640d60461552ef654cd92843c5ad865fbcfa96d013a5c5942173f9726dce2",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-8_75594dd",
+      "from_tag": "56-8_75594dd",
+      "filename": "skorionos-56-9_24d40d7-gnome-full.from_56-8_75594dd.skdelta",
+      "checksum": "sha256:fff058614a33491bc82bd4d5a76ffb9f99dc9731b6d1b8c03266be0863a09c32",
+      "size": 355081716,
+      "full_size": 3804801008,
+      "target_meta_hash": "9aa640d60461552ef654cd92843c5ad865fbcfa96d013a5c5942173f9726dce2",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-9_24d40d7-gnome-full.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:f64ad7e735fdc13fb6c1929cbf4c58a47a9cdcf67acf3ab67e20030cc2fb1c90",
+      "size": 1861086688,
+      "full_size": 3804801008,
+      "target_meta_hash": "9aa640d60461552ef654cd92843c5ad865fbcfa96d013a5c5942173f9726dce2",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-9_fae40be",
+      "from_tag": "56-9_fae40be",
+      "filename": "skorionos-56-9_24d40d7-gnome-full.from_56-9_fae40be.skdelta",
+      "checksum": "sha256:26d95aaf8e2d3d1cc6010a7ebb1a2aa38490c33de6468f2311c442571aad8c7f",
+      "size": 328661096,
+      "full_size": 3804801008,
+      "target_meta_hash": "9aa640d60461552ef654cd92843c5ad865fbcfa96d013a5c5942173f9726dce2",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-9_24d40d7-gnome-full.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:64f301c5046babf5614337d5d7dcc0b10b3e7c085f526c8f2d86e0118a919e6a",
+      "size": 1866000344,
+      "full_size": 3804801008,
+      "target_meta_hash": "9aa640d60461552ef654cd92843c5ad865fbcfa96d013a5c5942173f9726dce2",
+      "format": "rsync-batch"
+    }
+  ]
+}

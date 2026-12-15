@@ -1,0 +1,56 @@
+{
+  "version": "56-9_24d40d7",
+  "branch": "kde",
+  "deltas": [
+    {
+      "from_version": "56-4_a5829e0",
+      "from_tag": "56-4_a5829e0",
+      "filename": "skorionos-56-9_24d40d7-kde.from_56-4_a5829e0.skdelta",
+      "checksum": "sha256:152c45f3d8aa91eebf5b63cd96e2c26cb385ae8b4176e861fdcc0e003dbdfb4b",
+      "size": 1318902016,
+      "full_size": 3209412712,
+      "target_meta_hash": "f18417418a0ccb837ccdef1c2accc398a2e01769f6aecabf0558b78acbcae2fe",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-8_75594dd",
+      "from_tag": "56-8_75594dd",
+      "filename": "skorionos-56-9_24d40d7-kde.from_56-8_75594dd.skdelta",
+      "checksum": "sha256:eeec53d00250187588b9afe79a40abf8f2b267787b23d5db6729974328f27c9e",
+      "size": 38690576,
+      "full_size": 3209412712,
+      "target_meta_hash": "f18417418a0ccb837ccdef1c2accc398a2e01769f6aecabf0558b78acbcae2fe",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-7_29a9eb2",
+      "from_tag": "56-7_29a9eb2",
+      "filename": "skorionos-56-9_24d40d7-kde.from_56-7_29a9eb2.skdelta",
+      "checksum": "sha256:8897a31714e951f29905afd08b0c5cde38ba4c8ed5e5a4cf9c82c0454682b9ff",
+      "size": 482726112,
+      "full_size": 3209412712,
+      "target_meta_hash": "f18417418a0ccb837ccdef1c2accc398a2e01769f6aecabf0558b78acbcae2fe",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-9_fae40be",
+      "from_tag": "56-9_fae40be",
+      "filename": "skorionos-56-9_24d40d7-kde.from_56-9_fae40be.skdelta",
+      "checksum": "sha256:cfd6de5e6b316939380f9f227da81b69be270e9f6a3927b2a82ad1eec5cbb38d",
+      "size": 28193824,
+      "full_size": 3209412712,
+      "target_meta_hash": "f18417418a0ccb837ccdef1c2accc398a2e01769f6aecabf0558b78acbcae2fe",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-9_24d40d7-kde.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:a27e2f969d29479efe7104e1abb054e2ea82ddd90560a77ad380656728343178",
+      "size": 1315551248,
+      "full_size": 3209412712,
+      "target_meta_hash": "f18417418a0ccb837ccdef1c2accc398a2e01769f6aecabf0558b78acbcae2fe",
+      "format": "rsync-batch"
+    }
+  ]
+}
