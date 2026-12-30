@@ -1,0 +1,66 @@
+{
+  "version": "56-11_e075f09",
+  "branch": "gnome",
+  "deltas": [
+    {
+      "from_version": "56-10_a8837ff",
+      "from_tag": "56-10_a8837ff",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-10_a8837ff.skdelta",
+      "checksum": "sha256:11391dda069f51f4f22bde3213d6c8eda4fa8ec49310ccc5a21714c8ce1651df",
+      "size": 664070092,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-10_5005480",
+      "from_tag": "56-10_5005480",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-10_5005480.skdelta",
+      "checksum": "sha256:ea2d4a00e15c51931f31d8606a06b0ea57633ab776de136106cfe7321aee00f2",
+      "size": 661426084,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-5_560bc7f",
+      "from_tag": "56-5_560bc7f",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-5_560bc7f.skdelta",
+      "checksum": "sha256:6a2079aa5d02da7aa8e837ee27554ba663066c834671809955da34dd59dce2f2",
+      "size": 1291134492,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-9_fae40be",
+      "from_tag": "56-9_fae40be",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-9_fae40be.skdelta",
+      "checksum": "sha256:b46c8da60d05aaea7c9a656d7e054414177713ea761427ac07202941739b6302",
+      "size": 767131164,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-7_29a9eb2",
+      "from_tag": "56-7_29a9eb2",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-7_29a9eb2.skdelta",
+      "checksum": "sha256:27dbb58a2b1cfe49f66f89aa0f74f83e6b04da342ee44e6ef2f50aee6b185a77",
+      "size": 980593196,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    },
+    {
+      "from_version": "56-8_75594dd",
+      "from_tag": "56-8_75594dd",
+      "filename": "skorionos-56-11_e075f09-gnome.from_56-8_75594dd.skdelta",
+      "checksum": "sha256:dd5a210da0f41720e8c947ada996ce0f5b9f2bcb0c98d16acd7566e30f12d5af",
+      "size": 772546528,
+      "full_size": 2671376976,
+      "target_meta_hash": "714c16454f8f7d0a14717f1edb3e2b1c3c910fc141a38deed3fd4f098c19bf60",
+      "format": "rsync-batch"
+    }
+  ]
+}
